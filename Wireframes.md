@@ -7,3 +7,9 @@
 ![Selecting Question](https://user-images.githubusercontent.com/97988764/153531156-4b2f7bc2-8e95-4322-8a46-4639ba0c8fc9.png)
 ![Account Deletion](https://user-images.githubusercontent.com/97988764/153531158-f3a9a5e1-69cc-4728-8b63-4748d5f08857.png)
 
+Links:
+https://www.figma.com/file/jA8XGKb5pDI6eko27Iiw8f/350-HW?node-id=8%3A2
+Desktop
+
+https://www.figma.com/file/jA8XGKb5pDI6eko27Iiw8f/350-HW?node-id=24%3A127
+Mobile
